@@ -156,7 +156,7 @@ Responsibilities:
 - Setup testbed at different operation systems.
 - Cloud automated testing.
 - Curation of junior automation engineers.
-- Architect and main contributor to test framework.
+- Architecting of test framework for Yandex.Browser.
 
 OpenSource:
 - [Participant of allure team](https://github.com/allure-framework)
